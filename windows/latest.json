@@ -1,1 +1,9 @@
-{}
+{
+    "platform":  "windows",
+    "version":  "3.10.14",
+    "build":  271,
+    "fullVersion":  "3.10.14+271",
+    "tag":  "windows-3.10.14",
+    "downloadUrl":  "https://github.com/PoinAkat/PoinWork-Downloads/releases/download/windows-3.10.14/PoinWork_Setup.exe",
+    "publishedAt":  "2026-12-07T16:52:42.5175181Z"
+}
