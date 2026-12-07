@@ -1,1 +1,9 @@
-{}
+{
+  "platform": "macos",
+  "version": "3.10.14",
+  "build": 271,
+  "fullVersion": "3.10.14+271",
+  "tag": "macos-3.10.14",
+  "downloadUrl": "https://github.com/PoinAkat/PoinWork-Downloads/releases/download/macos-3.10.14/PoinWork_Mac.dmg",
+  "publishedAt": "2026-12-07T18:16:10.966736+00:00"
+}
