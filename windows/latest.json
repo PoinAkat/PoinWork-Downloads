@@ -1,9 +1,9 @@
 {
     "platform":  "windows",
-    "version":  "3.10.16",
-    "build":  273,
-    "fullVersion":  "3.10.16+273",
-    "tag":  "windows-3.10.16",
-    "downloadUrl":  "https://github.com/PoinAkat/PoinWork-Downloads/releases/download/windows-3.10.16/PoinWork_Setup.exe",
-    "publishedAt":  "2026-12-10T08:43:08.3003807Z"
+    "version":  "3.10.17",
+    "build":  274,
+    "fullVersion":  "3.10.17+274",
+    "tag":  "windows-3.10.17",
+    "downloadUrl":  "https://github.com/PoinAkat/PoinWork-Downloads/releases/download/windows-3.10.17/PoinWork_Setup.exe",
+    "publishedAt":  "2026-12-17T20:20:19.6620839Z"
 }
